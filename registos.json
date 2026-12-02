@@ -1726,5 +1726,14 @@
     "tipo": "Ensaio",
     "estado": "Faltou",
     "observacao": "Miguel Mota assegurou "
+  },
+  {
+    "musico": "Adelaide",
+    "instrumento": "Percussão",
+    "data": "2026-12-02",
+    "local": "Palco ",
+    "tipo": "Ensaio",
+    "estado": "Presente",
+    "observacao": ""
   }
 ]
