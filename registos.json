@@ -1825,5 +1825,14 @@
     "tipo": "Ensaio",
     "estado": "Presente",
     "observacao": ""
+  },
+  {
+    "musico": "Simone",
+    "instrumento": "Voz",
+    "data": "2026-12-02",
+    "local": "Palco ",
+    "tipo": "Ensaio",
+    "estado": "Presente",
+    "observacao": ""
   }
 ]
