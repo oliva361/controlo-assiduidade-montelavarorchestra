@@ -1708,5 +1708,14 @@
     "tipo": "Ensaio",
     "estado": "Presente",
     "observacao": ""
+  },
+  {
+    "musico": "Ivan",
+    "instrumento": "Bateria",
+    "data": "2026-12-02",
+    "local": "Palco ",
+    "tipo": "Ensaio",
+    "estado": "Faltou",
+    "observacao": ""
   }
 ]
