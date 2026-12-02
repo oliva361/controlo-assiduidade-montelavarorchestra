@@ -1852,5 +1852,14 @@
     "tipo": "Ensaio",
     "estado": "Faltou",
     "observacao": ""
+  },
+  {
+    "musico": "Daniel",
+    "instrumento": "Baixo Elétrico",
+    "data": "2026-12-02",
+    "local": "Palco ",
+    "tipo": "Ensaio",
+    "estado": "Presente",
+    "observacao": ""
   }
 ]
