@@ -1951,5 +1951,14 @@
     "tipo": "Ensaio",
     "estado": "Faltou",
     "observacao": ""
+  },
+  {
+    "musico": "Pedro B.",
+    "instrumento": "Sax Barítono",
+    "data": "2026-12-03",
+    "local": "Palco ",
+    "tipo": "Ensaio",
+    "estado": "Presente",
+    "observacao": ""
   }
 ]
