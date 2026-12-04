@@ -1915,5 +1915,14 @@
     "tipo": "Ensaio",
     "estado": "Presente",
     "observacao": ""
+  },
+  {
+    "musico": "Joana",
+    "instrumento": "Teclados",
+    "data": "2026-12-03",
+    "local": "Palco ",
+    "tipo": "Ensaio",
+    "estado": "Faltou",
+    "observacao": ""
   }
 ]
