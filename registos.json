@@ -1987,5 +1987,14 @@
     "tipo": "Ensaio",
     "estado": "Presente",
     "observacao": ""
+  },
+  {
+    "musico": "Ricardo S.",
+    "instrumento": "Trompete",
+    "data": "2026-12-03",
+    "local": "Palco ",
+    "tipo": "Ensaio",
+    "estado": "Presente",
+    "observacao": ""
   }
 ]
