@@ -2194,5 +2194,14 @@
     "tipo": "Serviço",
     "estado": "Presente",
     "observacao": ""
+  },
+  {
+    "musico": "André",
+    "instrumento": "Voz",
+    "data": "2026-12-06",
+    "local": "Palco ",
+    "tipo": "Serviço",
+    "estado": "Faltou",
+    "observacao": ""
   }
 ]
