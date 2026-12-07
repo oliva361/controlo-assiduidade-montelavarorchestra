@@ -2077,5 +2077,14 @@
     "tipo": "Serviço",
     "estado": "Presente",
     "observacao": ""
+  },
+  {
+    "musico": "Rafael",
+    "instrumento": "Piano",
+    "data": "2026-12-06",
+    "local": "Palco ",
+    "tipo": "Serviço",
+    "estado": "Presente",
+    "observacao": ""
   }
 ]
