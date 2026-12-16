@@ -2221,5 +2221,14 @@
     "tipo": "Serviço",
     "estado": "Presente",
     "observacao": ""
+  },
+  {
+    "musico": "Ivan",
+    "instrumento": "Bateria",
+    "data": "2026-12-16",
+    "local": "Sala ",
+    "tipo": "Ensaio",
+    "estado": "Faltou",
+    "observacao": ""
   }
 ]
