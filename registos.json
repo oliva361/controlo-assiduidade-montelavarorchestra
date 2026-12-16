@@ -2284,5 +2284,14 @@
     "tipo": "Ensaio",
     "estado": "Presente",
     "observacao": ""
+  },
+  {
+    "musico": "Alexandre",
+    "instrumento": "Sax Tenor",
+    "data": "2026-12-16",
+    "local": "Sala ",
+    "tipo": "Ensaio",
+    "estado": "Presente",
+    "observacao": ""
   }
 ]
