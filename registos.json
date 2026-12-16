@@ -2266,5 +2266,14 @@
     "tipo": "Ensaio",
     "estado": "Presente",
     "observacao": ""
+  },
+  {
+    "musico": "Victor",
+    "instrumento": "Sax Alto",
+    "data": "2026-12-16",
+    "local": "Sala ",
+    "tipo": "Ensaio",
+    "estado": "Presente",
+    "observacao": ""
   }
 ]
