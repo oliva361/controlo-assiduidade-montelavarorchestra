@@ -2311,5 +2311,14 @@
     "tipo": "Ensaio",
     "estado": "Presente",
     "observacao": ""
+  },
+  {
+    "musico": "Kika",
+    "instrumento": "Trombone",
+    "data": "2026-12-16",
+    "local": "Sala ",
+    "tipo": "Ensaio",
+    "estado": "Presente",
+    "observacao": ""
   }
 ]
